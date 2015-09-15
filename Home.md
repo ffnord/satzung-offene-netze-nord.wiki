@@ -1,6 +1,9 @@
 #Hier die Satzung einmal als plain text zum editieren, wer kein latech hat/kann:
 
-Satzung Freifunk Nord e.V.
+```
+
+#### Seite 1
+
 Satzung
 Freifunk Nord e.V.
 Gründungssatzung vom 01.01.1900
@@ -32,7 +35,8 @@ ten keine Zuwendungen aus den Mitteln des Vereins.
 Vermögen des Vereins an Förderverein Freie Netze e.V. oder an eine andere steuerbe-
 günstigte Körperschaft oder Körperschaft öffentlichen Rechts, welche es unmittelbar
 für gemeinnützige Zwecke verwenden darf.
-1Satzung Freifunk Nord e.V.
+
+#### Seite 2
 5. Ausscheidende Mitglieder haben keinen Anspruch auf das Vereinsvermögen.
 6. Über die Auflösung des Vereines entscheidet eine Mitgliederversammlung, die eigens
 zu diesem Zweck einberufen wird. Die Auflösung gilt als beschlossen wenn 75 von 100
@@ -69,7 +73,9 @@ weise erlassen.
 den. Er wird mit Endes des Geschäftsjahrs wirksam und muss sechs Wochen
 vor dessen Ablauf mitgeteilt worden sein. Auf Wunsch des Mitglieds kann die
 Wirksamkeit auch mit sofortiger Wirkung eintreten.
-2Satzung Freifunk Nord e.V.
+
+#### Seite 3
+
 (j) Der Ausschluss erfolgt durch den Vorstand. Der Ausgeschlossene kann innerhalb
 eines Monats nach Zugang des Beschlusses Einspruch einlegen und die nächste
 Mitgliederversammlung anrufen, von der die Gültigkeit des Ausschlusses mit
@@ -107,7 +113,9 @@ termin mit einer schriftlichen Mitteilung an die Mitglieder angekündigt.
 ii. Ein Antrag an die Mitgliederversammlung gilt als fristgemäß eingereicht,
 wenn er zwei Wochen vor Beginn der Mitgliederversammlung beim Vorstand
 eingegangen ist.
-3Satzung Freifunk Nord e.V.
+
+#### Seite 4
+
 2. Der Vorstand
 (a) Der Vorstand des Vereins besteht aus drei Personen: Der 1. Vorsitzende, der 2.
 Vorsitzende und der Schatzmeister sind Vorstand im Sinne des § 26 des Bürger-
@@ -134,4 +142,5 @@ Genehmigt
 1. Vorsitzender Freifunker 1
 2. Vorsitzender Freifunker 2
 Schatzmeister Freifunker 3
-4
+
+```
