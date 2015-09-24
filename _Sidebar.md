@@ -1,0 +1,1 @@
+Weitere Details hier: https://ffhh.pads.ccc.de/ffnord-vereinsgruendung
